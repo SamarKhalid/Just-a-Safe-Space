@@ -1,0 +1,28 @@
+{
+  "name": "just-a-safe-space",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Just a Safe Space — Interactive pitch demo for 2ol Ameen by Samar Khaled (@just.a.safe.space1)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "framer-motion": "^14.14.0",
+    "lucide-react": "^1.82.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.8.3",
+    "vite": "^8.4.0"
+  }
+}
+
